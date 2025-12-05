@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grand Line: Reborn – Official Game Site</title>
+
+  <!-- Import Anime Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Bebas Neue', sans-serif;
+      background: #090909;
+      color: #f5f5f5;
+      overflow-x: hidden;
+    }
+
+    /* Background Burning Fog */
+    .fog {
+      position: fixed;
+      top: 0; left: 0;
+      width: 200%; height: 200%;
+      background: radial-gradient(circle, rgba(255,0,0,0.15), transparent 70%);
+      animation: fogMove 15s infinite linear;
+      z-index: -10;
+    }
+    @keyframes fogMove {
+      0% { transform: translate(-20%, -20%); }
+      100% { transform: translate(20%, 20%); }
+    }
+
+    /* Animated Burning Border */
+    header {
+      background: #110000;
+      padding: 30px;
+      text-align: center;
+      font-size: 60px;
+      color: #ff1e1e;
+      letter-spacing: 5px;
+      border-bottom: 4px solid red;
+      text-shadow: 0 0 25px red;
+      animation: glowPulse 2s infinite;
+    }
+    @keyframes glowPulse {
+      0% { text-shadow: 0 0 10px red; }
+      50% { text-shadow: 0 0 35px #ff3333; }
+      100% { text-shadow: 0 0 10px red; }
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 80vh;
+      background: url('https://free-3dtextureshd.com/wp-content/uploads/2025/01/114.jpg.webp') center/cover no-repeat;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.65);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      color: #ff4444;
+      text-shadow: 0 0 20px red;
+      animation: fadeIn 2s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero h1 { font-size: 90px; }
+    .hero p { font-size: 28px; color: #ffdddd; margin-bottom: 20px; }
+
+    .download-btn {
+      background: linear-gradient(90deg, #ff0000, #660000);
+      padding: 18px 45px;
+      border-radius: 12px;
+      color: white;
+      font-size: 26px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 0 20px red;
+      transition: 0.3s;
+    }
+    .download-btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 40px red;
+    }
+
+    /* Section */
+    .section {
+      width: 88%; margin: 50px auto;
+      background: #110000;
+      border-left: 4px solid red;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255,0,0,0.4);
+      animation: slideUp 1s ease;
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section h2 {
+      font-size: 45px;
+      color: #ff1a1a;
+      text-shadow: 0 0 10px red;
+      margin-bottom: 20px;
+    }
+    .section p, li { font-size: 22px; margin-bottom: 10px; }
+
+    /* Character Showcase Slider */
+    .slider {
+      width: 100%; display: flex; gap: 20px;
+      overflow-x: scroll;
+      padding-bottom: 20px;
+      scroll-behavior: smooth;
+    }
+    .character-card {
+      min-width: 300px; height: 420px;
+      border-radius: 15px;
+      background: #220000;
+      box-shadow: 0 0 20px rgba(255,0,0,0.4);
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .character-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      border-radius: inherit;
+    }
+
+    /* Footer */
+    footer {
+      background: #0b0000;
+      color: #bb0000;
+      padding: 20px;
+      text-align: center;
+      margin-top: 50px;
+      border-top: 3px solid red;
+    }
+
+    /* Music Button */
+    .music-btn {
+      position: fixed;
+      bottom: 25px; right: 25px;
+      background: #ff0000;
+      width: 60px; height: 60px;
+      border-radius: 50%;
+      color: white;
+      font-size: 25px;
+      text-align: center;
+      line-height: 60px;
+      cursor: pointer;
+      box-shadow: 0 0 20px red;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="fog"></div>
+
+  <header>GRAND LINE: REBORN</header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Grand Line: Reborn</h1>
+      <p>Awaken your destiny. Rule the seas. Become legendary.</p>
+      <a href="#download" class="download-btn">Download Game</a>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="section">
+    <h2>About the Game</h2>
+    <p>Grand Line: Reborn is a high‑intensity anime pirate RPG inspired by legendary seas, devil powers, and epic combat styles.</p>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="section">
+    <h2>Features</h2>
+    <ul>
+      <li>🔥 Devil‑style abilities & transformations</li>
+      <li>⚔️ Fast‑paced combat animations</li>
+      <li>🏝️ Explore dangerous and mysterious islands</li>
+      <li>👑 Become a pirate emperor</li>
+    </ul>
+  </div>
+
+  <!-- CHARACTER SLIDER -->
+  <div class="section">
+    <h2>Character Showcase</h2>
+    <div class="slider">
+      <div class="character-card" style="background-image:url('https://i.pinimg.com/736x/4d/1b/5e/4d1b5e1e7c1ec65866e5f87b508d4255.jpg')"></div>
+      <div class="character-card" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTNNMZfLF-iCYR-Q5pBehfCyUa49oEgsmZYQ&s')"></div>
+      <div class="character-card" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxy7LBsr4UH-GcUjIgTsZTQnfHJCpLUNjUPA&s')"></div>
+    </div>
+  </div>
+
+  <!-- DOWNLOAD -->
+  <div class="section" id="download">
+    <h2>Download Game (Coming Soon)</h2>
+    <p>The game is currently under development — sign up to be notified when each build is ready.</p>
+
+    <!-- Progress -->
+    <div style="margin:20px 0;">
+      <div style="font-size:20px;margin-bottom:8px;color:#ffbdbd;">Development Progress: <span id="progress-percent">40%</span></div>
+      <div style="background:#2b0000;border-radius:12px;padding:3px;">
+        <div id="progress-bar" style="width:40%;height:20px;background:linear-gradient(90deg,#ff0000,#660000);border-radius:9px;box-shadow:0 0 12px rgba(255,0,0,0.4)"></div>
+      </div>
+    </div>
+
+    <!-- Platform buttons (disabled until builds ready) -->
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;">
+      <a class="download-btn" id="win-btn" href="#" onclick="return false" style="opacity:0.35;pointer-events:none;">Windows (Coming Soon)</a>
+      <a class="download-btn" id="mac-btn" href="#" onclick="return false" style="opacity:0.35;pointer-events:none;">macOS (Coming Soon)</a>
+      <a class="download-btn" id="linux-btn" href="#" onclick="return false" style="opacity:0.35;pointer-events:none;">Linux (Coming Soon)</a>
+    </div>
+
+    <!-- Notify form -->
+    <div style="margin-top:22px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+      <input id="notify-email" type="email" placeholder="Your email" style="padding:12px;border-radius:10px;border:1px solid #330000;background:#0e0000;color:#fff;font-size:16px;width:280px;" />
+      <button onclick="subscribeNotify()" style="padding:12px 18px;border-radius:10px;background:#ff1a1a;border:none;color:white;font-weight:bold;cursor:pointer;box-shadow:0 0 12px red;">Notify Me</button>
+      <div id="notify-msg" style="color:#ffbdbd;margin-left:8px;font-size:15px;"></div>
+    </div>
+
+    <p style="margin-top:12px;color:#ffbdbd;font-size:15px;">Want us to add other platforms or early-access builds? Reply with links and platform names and we'll enable the buttons instantly.</p>
+  </div>
+
+  <footer>© 2025 Grand Line: Reborn – All Rights Reserved</footer>
+
+  <!-- Background Music -->
+  <audio id="bgm" loop>
+    <source src="YOUR-MUSIC-LINK" type="audio/mp3">
+  </audio>
+  <div class="music-btn" onclick="toggleMusic()">♪</div>
+
+  <script>
+    function toggleMusic() {
+      const music = document.getElementById('bgm');
+      if (music.paused) music.play(); else music.pause();
+    }
+  </script>
+
+</body>
+</html>
